@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Sirene UWS — Full Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body class="page-uws">
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-line"></div>
+            <span class="loader-text">Menu</span>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo"><img src="logo.webp" alt="La Sirene NYC" class="nav-logo-img"></a>
+            <div class="nav-links">
+                <a href="soho.html" class="nav-link">SoHo</a>
+                <a href="uws.html" class="nav-link active">UWS</a>
+                <a href="taureau.html" class="nav-link">Taureau</a>
+                <a href="margaux.html" class="nav-link">Margaux</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+            </div>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-uws" target="_blank" class="nav-reserve-btn">Reserve</a>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="soho.html" class="mobile-link">SoHo</a>
+            <a href="uws.html" class="mobile-link mobile-link-active">UWS</a>
+            <a href="taureau.html" class="mobile-link">Taureau</a>
+            <a href="margaux.html" class="mobile-link">Margaux</a>
+            <a href="gallery.html" class="mobile-link">Gallery</a>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-uws" target="_blank" class="mobile-link mobile-link-cta">Reserve a Table</a>
+        </div>
+    </div>
+
+    <!-- MENU HERO -->
+    <section class="menu-hero">
+        <div class="menu-hero-bg">
+            <div class="menu-hero-gradient page-hero-gradient-uws"></div>
+        </div>
+        <div class="hero-grain"></div>
+        <div class="menu-hero-content">
+            <a href="uws.html" class="menu-breadcrumb reveal-up">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                Back to UWS
+            </a>
+            <div class="menu-hero-badge reveal-up" style="animation-delay: 0.15s">
+                <span class="brunch-badge">BRUNCH</span>
+            </div>
+            <h1 class="menu-hero-title reveal-up" style="animation-delay: 0.3s">La Sirene <em>UWS</em></h1>
+            <p class="menu-hero-sub reveal-up" style="animation-delay: 0.45s">Full Menu</p>
+        </div>
+    </section>
+
+    <!-- STICKY CATEGORY NAV -->
+    <nav class="menu-category-nav">
+        <div class="menu-category-nav-inner">
+            <a href="#brunch" class="menu-cat-link active">Brunch</a>
+            <a href="#appetizers" class="menu-cat-link">Appetizers</a>
+            <a href="#mains" class="menu-cat-link">Mains</a>
+            <a href="#desserts" class="menu-cat-link">Desserts</a>
+            <a href="#drinks" class="menu-cat-link">Drinks</a>
+        </div>
+    </nav>
+
+    <!-- MENU BODY -->
+    <div class="menu-body">
+
+        <!-- BRUNCH -->
+        <section class="menu-category menu-reveal" id="brunch">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><em>Brunch</em></h2>
+                <p class="menu-category-note">Served Saturday &amp; Sunday</p>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Quiche Lorraine</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Buttery pastry filled with lardons, Gruyere, and fresh herbs</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">lardons</span>
+                        <span class="menu-item-tag">Gruyere</span>
+                        <span class="menu-item-tag">fresh herbs</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Crepe Monsieur</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Savory crepe filled with ham and Gruyere, topped with creamy bechamel</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">ham</span>
+                        <span class="menu-item-tag">Gruyere</span>
+                        <span class="menu-item-tag">bechamel</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Eggs Benedict Parisien</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Perfectly poached eggs with silky hollandaise on toasted brioche</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">poached eggs</span>
+                        <span class="menu-item-tag">hollandaise</span>
+                        <span class="menu-item-tag">brioche</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Croque Madame</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Classic ham and Gruyere sandwich with bechamel and a fried egg</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">ham</span>
+                        <span class="menu-item-tag">Gruyere</span>
+                        <span class="menu-item-tag">fried egg</span>
+                        <span class="menu-item-tag">bechamel</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">French Toast</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Thick-cut brioche with fresh berries and a drizzle of maple syrup</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">brioche</span>
+                        <span class="menu-item-tag">berries</span>
+                        <span class="menu-item-tag">maple syrup</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIVIDER -->
+        <div class="menu-divider">
+            <span class="menu-divider-line"></span>
+            <span class="menu-divider-dot"></span>
+            <span class="menu-divider-line"></span>
+        </div>
+
+        <!-- APPETIZERS -->
+        <section class="menu-category menu-reveal" id="appetizers">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><em>Appetizers</em></h2>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Escargots</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Burgundy snails roasted in garlic butter with fresh parsley</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">burgundy snails</span>
+                        <span class="menu-item-tag">garlic butter</span>
+                        <span class="menu-item-tag">parsley</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Foie Gras Terrine</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">House-made terrine with fig compote, served with toasted brioche</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">house-made</span>
+                        <span class="menu-item-tag">fig compote</span>
+                        <span class="menu-item-tag">brioche</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Soupe a l'Oignon</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Rich broth of caramelized onions crowned with a golden Gruyere crouton</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">caramelized onions</span>
+                        <span class="menu-item-tag">Gruyere crouton</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Pate de Campagne</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Country-style pork pate served with cornichons and whole grain mustard</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">country-style pork pate</span>
+                        <span class="menu-item-tag">cornichons</span>
+                        <span class="menu-item-tag">mustard</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Salade Nicoise</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Classic Provencal salad with tuna, olives, egg, green beans, and potatoes</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">tuna</span>
+                        <span class="menu-item-tag">olives</span>
+                        <span class="menu-item-tag">egg</span>
+                        <span class="menu-item-tag">green beans</span>
+                        <span class="menu-item-tag">potatoes</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIVIDER -->
+        <div class="menu-divider">
+            <span class="menu-divider-line"></span>
+            <span class="menu-divider-dot"></span>
+            <span class="menu-divider-line"></span>
+        </div>
+
+        <!-- MAINS -->
+        <section class="menu-category menu-reveal" id="mains">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><em>Mains</em></h2>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Hanger Steak Rossini</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Pan-seared hanger steak topped with seared foie gras and Madeira sauce</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">pan-seared</span>
+                        <span class="menu-item-tag">foie gras</span>
+                        <span class="menu-item-tag">Madeira sauce</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Cassoulet</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Hearty French casserole of duck confit, sausage, and white beans</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">duck confit</span>
+                        <span class="menu-item-tag">sausage</span>
+                        <span class="menu-item-tag">white beans</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Braised Rabbit</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Tender rabbit braised with wild mushrooms, pearl onions, and thyme jus</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">wild mushrooms</span>
+                        <span class="menu-item-tag">pearl onions</span>
+                        <span class="menu-item-tag">thyme jus</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Coq au Vin</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Free-range chicken braised in red wine with pearl onions and lardons</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">free-range chicken</span>
+                        <span class="menu-item-tag">red wine</span>
+                        <span class="menu-item-tag">pearl onions</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Roasted Cornish Hen</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Herb-roasted whole Cornish hen with seasonal vegetables</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">herb-roasted</span>
+                        <span class="menu-item-tag">seasonal vegetables</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Duck Breast</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Pan-seared duck breast with cherry reduction and potato gratin</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">pan-seared</span>
+                        <span class="menu-item-tag">cherry reduction</span>
+                        <span class="menu-item-tag">potato gratin</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Bouillabaisse</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Traditional Provencal fish stew served with rouille and toasted croutons</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">Provencal fish stew</span>
+                        <span class="menu-item-tag">rouille</span>
+                        <span class="menu-item-tag">croutons</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIVIDER -->
+        <div class="menu-divider">
+            <span class="menu-divider-line"></span>
+            <span class="menu-divider-dot"></span>
+            <span class="menu-divider-line"></span>
+        </div>
+
+        <!-- DESSERTS -->
+        <section class="menu-category menu-reveal" id="desserts">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><em>Desserts</em></h2>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Creme Brulee</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Classic vanilla custard with a perfectly caramelized sugar crust</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">vanilla custard</span>
+                        <span class="menu-item-tag">caramelized sugar</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Tarte Tatin</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Caramelized apple upside-down tart with buttery puff pastry and vanilla ice cream</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">caramelized apple</span>
+                        <span class="menu-item-tag">puff pastry</span>
+                        <span class="menu-item-tag">vanilla ice cream</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Profiteroles</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Light choux pastry filled with cream, drizzled with warm chocolate sauce</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">choux pastry</span>
+                        <span class="menu-item-tag">chocolate sauce</span>
+                        <span class="menu-item-tag">whipped cream</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Mousse au Chocolat</h3>
+                        <a href="#" class="menu-item-instagram" aria-label="View on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    <p class="menu-item-description">Airy dark chocolate mousse topped with fresh whipped cream</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">dark chocolate</span>
+                        <span class="menu-item-tag">whipped cream</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIVIDER -->
+        <div class="menu-divider">
+            <span class="menu-divider-line"></span>
+            <span class="menu-divider-dot"></span>
+            <span class="menu-divider-line"></span>
+        </div>
+
+        <!-- DRINKS -->
+        <section class="menu-category menu-reveal" id="drinks">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><em>Drinks</em></h2>
+            </div>
+
+            <!-- Red Wines -->
+            <div class="menu-subsection">
+                <h3 class="menu-subsection-title">Red Wines</h3>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Bordeaux</h3>
+                    </div>
+                    <p class="menu-item-description">Selection of fine Bordeaux reds from premier estates</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">red wine</span>
+                        <span class="menu-item-tag">Bordeaux</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Burgundy</h3>
+                    </div>
+                    <p class="menu-item-description">Elegant Pinot Noirs from the Burgundy region</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">red wine</span>
+                        <span class="menu-item-tag">Burgundy</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Cotes du Rhone</h3>
+                    </div>
+                    <p class="menu-item-description">Full-bodied blends from the southern Rhone Valley</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">red wine</span>
+                        <span class="menu-item-tag">Rhone Valley</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- White Wines -->
+            <div class="menu-subsection">
+                <h3 class="menu-subsection-title">White Wines</h3>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Chablis</h3>
+                    </div>
+                    <p class="menu-item-description">Crisp, mineral-driven Chardonnay from northern Burgundy</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">white wine</span>
+                        <span class="menu-item-tag">Chablis</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Sancerre</h3>
+                    </div>
+                    <p class="menu-item-description">Bright Sauvignon Blanc from the Loire Valley</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">white wine</span>
+                        <span class="menu-item-tag">Sancerre</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Loire Valley Selection</h3>
+                    </div>
+                    <p class="menu-item-description">Aromatic whites from the garden of France</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">white wine</span>
+                        <span class="menu-item-tag">Loire Valley</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cocktails -->
+            <div class="menu-subsection">
+                <h3 class="menu-subsection-title">Cocktails</h3>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Kir Royal</h3>
+                    </div>
+                    <p class="menu-item-description">Champagne with a splash of creme de cassis</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">Champagne</span>
+                        <span class="menu-item-tag">creme de cassis</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">French 75</h3>
+                    </div>
+                    <p class="menu-item-description">Gin, lemon juice, sugar, and Champagne</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">gin</span>
+                        <span class="menu-item-tag">Champagne</span>
+                        <span class="menu-item-tag">lemon</span>
+                    </div>
+                </div>
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Sidecar</h3>
+                    </div>
+                    <p class="menu-item-description">Cognac, orange liqueur, and fresh lemon juice</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">cognac</span>
+                        <span class="menu-item-tag">orange liqueur</span>
+                        <span class="menu-item-tag">lemon</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beer & Cider -->
+            <div class="menu-subsection">
+                <h3 class="menu-subsection-title">Beer &amp; Cider</h3>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item menu-reveal">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">French Beer &amp; Cider Selection</h3>
+                    </div>
+                    <p class="menu-item-description">Rotating selection of imported French beers and artisanal ciders</p>
+                    <div class="menu-item-tags">
+                        <span class="menu-item-tag">beer</span>
+                        <span class="menu-item-tag">cider</span>
+                        <span class="menu-item-tag">French imports</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- MENU FOOTER CTA -->
+    <section class="menu-footer-cta">
+        <div class="menu-footer-cta-inner scroll-reveal">
+            <h2>Reserve Your <em>Table</em></h2>
+            <p>Join us at La Sirene UWS for brunch or dinner in the heart of the Upper West Side</p>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-uws" target="_blank" class="btn-primary">Reserve on Resy</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,30 Q360,0 720,30 Q1080,60 1440,30 L1440,60 L0,60 Z" fill="var(--navy)"/>
+            </svg>
+        </div>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="logo.webp" alt="La Sirene NYC" class="footer-logo-img">
+                    <p class="footer-tagline">Authentic Homemade French Flavors<br>& Recipes Since 2007</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/lasirenenyc" target="_blank" class="social-link"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                    <a href="https://tiktok.com/@lasirene_nyc" target="_blank" class="social-link"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.17V11.7a4.83 4.83 0 01-3.77-1.24V6.69h3.77z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="soho.html">SoHo</a>
+                    <a href="uws.html">UWS</a>
+                    <a href="taureau.html">Taureau</a>
+                    <a href="margaux.html">Margaux</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+                <p class="footer-copy">&copy; 2007-2025 La Sirene NYC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>

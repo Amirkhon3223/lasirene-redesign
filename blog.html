@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — La Sirene NYC · Stories & Updates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body class="page-blog">
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-line"></div>
+            <span class="loader-text">Blog</span>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo"><img src="logo.webp" alt="La Sirene NYC" class="nav-logo-img"></a>
+            <div class="nav-links">
+                <a href="soho.html" class="nav-link">SoHo</a>
+                <a href="uws.html" class="nav-link">UWS</a>
+                <a href="taureau.html" class="nav-link">Taureau</a>
+                <a href="margaux.html" class="nav-link">Margaux</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+            </div>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-soho" target="_blank" class="nav-reserve-btn">Reserve</a>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="soho.html" class="mobile-link">SoHo</a>
+            <a href="uws.html" class="mobile-link">UWS</a>
+            <a href="taureau.html" class="mobile-link">Taureau</a>
+            <a href="margaux.html" class="mobile-link">Margaux</a>
+            <a href="gallery.html" class="mobile-link">Gallery</a>
+            <a href="blog.html" class="mobile-link">Blog</a>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-soho" target="_blank" class="mobile-link mobile-link-cta">Reserve a Table</a>
+        </div>
+    </div>
+
+    <!-- ============================================
+         SECTION 1: BLOG HERO
+         ============================================ -->
+    <section class="blog-hero">
+        <div class="blog-hero-bg">
+            <div class="blog-hero-gradient"></div>
+        </div>
+        <div class="blog-hero-content">
+            <h1 class="blog-hero-title scroll-reveal">Our <em>Blog</em></h1>
+            <p class="blog-hero-subtitle scroll-reveal">Stories, updates, and behind-the-scenes from La Sirene</p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 2: BLOG LISTING
+         ============================================ -->
+    <section class="blog-listing">
+        <div class="blog-listing-grid">
+
+            <!-- Post 1 -->
+            <a href="blog-post-1.html" class="blog-card scroll-reveal">
+                <div class="blog-card-img" style="background-image: url('https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LASIRENEFOUNDUE-LOW-RES-24-scaled-qwppv9acr4d7x81d53mi4jm5h5o7ld50e8f6tzp408.jpg');">
+                    <span class="blog-card-category">News</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-card-date">March 2025</span>
+                    <h3>Spring Menu Arrives at La Sirene</h3>
+                    <p>Fresh seasonal ingredients take center stage as Chef Didier unveils our new spring collection — from vibrant salads to delicate fish preparations.</p>
+                    <span class="blog-card-read-more">Read More &rarr;</span>
+                </div>
+            </a>
+
+            <!-- Post 2 -->
+            <a href="blog-post-2.html" class="blog-card scroll-reveal">
+                <div class="blog-card-img" style="background-image: url('wBT37FiQ.jpeg');">
+                    <span class="blog-card-category">Culture</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-card-date">February 2025</span>
+                    <h3>The Art of BYOB: Why We Celebrate Your Wine</h3>
+                    <p>At La Sirene SoHo, we believe great wine should meet great food without the markup. Discover why our BYOB policy has become a neighborhood tradition.</p>
+                    <span class="blog-card-read-more">Read More &rarr;</span>
+                </div>
+            </a>
+
+            <!-- Post 3 -->
+            <a href="blog-post-3.html" class="blog-card scroll-reveal">
+                <div class="blog-card-img" style="background-image: url('https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LASIRENEFOUNDUE-LOW-RES-10-scaled-qwcmc0121siprjjnpyaasowoswjyk7jm6ifaqv2weg.jpg');">
+                    <span class="blog-card-category">Fondue</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-card-date">January 2025</span>
+                    <h3>Fondue Night: A Guide to Taureau's Best Pots</h3>
+                    <p>From the fiery Devil Whiff to the truffle-laced Perigord — a deep dive into our six signature cheese fondues and how to enjoy them.</p>
+                    <span class="blog-card-read-more">Read More &rarr;</span>
+                </div>
+            </a>
+
+            <!-- Post 4 -->
+            <a href="blog-post-4.html" class="blog-card scroll-reveal">
+                <div class="blog-card-img" style="background-image: url('https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/2024_Snappr-Food-Severine0238-scaled-qwcn00skpdeigsnjgc32imorbe5n9qwo5em09fgpe0.jpg');">
+                    <span class="blog-card-category">Chef</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-card-date">December 2024</span>
+                    <h3>99% From Scratch: Chef Didier's Philosophy</h3>
+                    <p>Everything at La Sirene is made in-house — from the bread to the sauces. Learn about Chef Didier's unwavering commitment to authenticity and craft.</p>
+                    <span class="blog-card-read-more">Read More &rarr;</span>
+                </div>
+            </a>
+
+            <!-- Post 5 -->
+            <a href="blog-post-5.html" class="blog-card scroll-reveal">
+                <div class="blog-card-img" style="background-image: url('https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_36-scaled-1-qwppimckivebihioc6vfm7d442gxweo4hcp3xvjw58.jpg');">
+                    <span class="blog-card-category">Events</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-card-date">November 2024</span>
+                    <h3>Holiday Private Dining at La Sirene</h3>
+                    <p>Celebrate the season with an intimate private dining experience — custom menus, festive ambiance, and the warmth of French hospitality at its finest.</p>
+                    <span class="blog-card-read-more">Read More &rarr;</span>
+                </div>
+            </a>
+
+            <!-- Post 6 -->
+            <a href="blog-post-6.html" class="blog-card scroll-reveal">
+                <div class="blog-card-img" style="background-image: url('https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/2024_Snappr-Food-Severine0377-scaled-qwcna5hyd39rlhxsapqbe2nlsw828b4ivjqegsfybs.jpg');">
+                    <span class="blog-card-category">Menu</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-card-date">October 2024</span>
+                    <h3>Behind the Dish: Our Boneless Rabbit</h3>
+                    <p>A labor of love and technique — discover the story behind La Sirene's signature boneless rabbit, a dish that has captivated diners for over a decade.</p>
+                    <span class="blog-card-read-more">Read More &rarr;</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,30 Q360,0 720,30 Q1080,60 1440,30 L1440,60 L0,60 Z" fill="var(--navy)"/>
+            </svg>
+        </div>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="logo.webp" alt="La Sirene NYC" class="footer-logo-img">
+                    <p class="footer-tagline">Authentic Homemade French Flavors<br>& Recipes Since 2007</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/lasirenenyc" target="_blank" class="social-link">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        
+                    </a>
+                    <a href="https://tiktok.com/@lasirene_nyc" target="_blank" class="social-link">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.17V11.7a4.83 4.83 0 01-3.77-1.24V6.69h3.77z"/></svg>
+                        
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="soho.html">SoHo</a>
+                    <a href="uws.html">UWS</a>
+                    <a href="taureau.html">Taureau</a>
+                    <a href="margaux.html">Margaux</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+                <p class="footer-copy">&copy; 2007-2025 La Sirene NYC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

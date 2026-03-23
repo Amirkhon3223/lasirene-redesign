@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — La Sirene NYC · A Visual Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery-page.css">
+</head>
+<body class="page-gallery">
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-line"></div>
+            <span class="loader-text">Gallery</span>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo"><img src="logo.webp" alt="La Sirene NYC" class="nav-logo-img"></a>
+            <div class="nav-links">
+                <a href="soho.html" class="nav-link">SoHo</a>
+                <a href="uws.html" class="nav-link">UWS</a>
+                <a href="taureau.html" class="nav-link">Taureau</a>
+                <a href="margaux.html" class="nav-link">Margaux</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+            </div>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-soho" target="_blank" class="nav-reserve-btn">Reserve</a>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="soho.html" class="mobile-link">SoHo</a>
+            <a href="uws.html" class="mobile-link">UWS</a>
+            <a href="taureau.html" class="mobile-link">Taureau</a>
+            <a href="margaux.html" class="mobile-link">Margaux</a>
+            <a href="gallery.html" class="mobile-link">Gallery</a>
+            <a href="https://resy.com/cities/new-york-ny/venues/la-sirene-soho" target="_blank" class="mobile-link mobile-link-cta">Reserve a Table</a>
+        </div>
+    </div>
+
+    <!-- ============================================
+         SECTION 1: COMPACT HERO
+         ============================================ -->
+    <section class="gallery-hero">
+        <div class="gallery-hero-bg">
+            <div class="gallery-hero-gradient"></div>
+        </div>
+        <div class="gallery-hero-content">
+            <nav class="gallery-breadcrumb scroll-reveal">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="breadcrumb-current">Gallery</span>
+            </nav>
+            <h1 class="gallery-hero-title scroll-reveal">Gallery</h1>
+            <p class="gallery-hero-subtitle scroll-reveal">A visual journey through La Sirene's four concepts</p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 2: FILTER BAR
+         ============================================ -->
+    <div class="gallery-filter-bar" id="filterBar">
+        <div class="gallery-filter-inner">
+            <button class="gallery-filter-btn active" data-filter="all">All</button>
+            <button class="gallery-filter-btn" data-filter="soho">SoHo</button>
+            <button class="gallery-filter-btn" data-filter="uws">UWS</button>
+            <button class="gallery-filter-btn" data-filter="taureau">Taureau</button>
+            <button class="gallery-filter-btn" data-filter="margaux">Margaux</button>
+        </div>
+    </div>
+
+    <!-- ============================================
+         SECTION 3: MASONRY PHOTO GRID
+         ============================================ -->
+    <section class="gallery-grid-section">
+        <div class="gallery-grid" id="galleryGrid">
+
+            <!-- Item 1 — SoHo — tall -->
+            <div class="gallery-item gallery-item-tall scroll-reveal" data-location="soho">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_36-scaled-1-qwppimckivebihioc6vfm7d442gxweo4hcp3xvjw58.jpg" alt="La Sirene SoHo — Dining Room" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">SoHo</span>
+                        <span class="gallery-item-caption">The Dining Room</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 — Margaux -->
+            <div class="gallery-item scroll-reveal" data-location="margaux">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/2024_Snappr-Food-Severine0238-scaled-qwcn00skpdeigsnjgc32imorbe5n9qwo5em09fgpe0.jpg" alt="Margaux — Foie Gras au Torchon" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Margaux</span>
+                        <span class="gallery-item-caption">Foie Gras au Torchon</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 — Taureau -->
+            <div class="gallery-item scroll-reveal" data-location="taureau">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LASIRENE-56-scaled-1-qwppia4o20xlbk0fbjla7sg4e2564cbm3o7spa20e4.jpg" alt="Taureau — Chef at Work" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Taureau</span>
+                        <span class="gallery-item-caption">Chef at Work</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 — UWS — tall -->
+            <div class="gallery-item gallery-item-tall scroll-reveal" data-location="uws">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/2024/11/2024_Snappr-Food-Severine0398-768x1151.jpg" alt="La Sirene UWS — Roasted Cornish Hen" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">UWS</span>
+                        <span class="gallery-item-caption">Roasted Cornish Hen</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 — UWS -->
+            <div class="gallery-item scroll-reveal" data-location="uws">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_13-scaled-1-qwppicy6mj1qiokh145e6tnid4zdedmeesx65l7be8.jpg" alt="La Sirene UWS — Interior" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">UWS</span>
+                        <span class="gallery-item-caption">Amsterdam Ave Interior</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 — Margaux — tall -->
+            <div class="gallery-item gallery-item-tall scroll-reveal" data-location="margaux">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/2024_Snappr-Food-Severine0377-scaled-qwcna5hyd39rlhxsapqbe2nlsw828b4ivjqegsfybs.jpg" alt="Margaux — Boneless Rabbit" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Margaux</span>
+                        <span class="gallery-item-caption">Boneless Rabbit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 7 — SoHo -->
+            <div class="gallery-item scroll-reveal" data-location="soho">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_69-scaled-1-qwppiglqv3e3yf85exuylutuvj9ogtlznz5xvfzb8g.jpg" alt="La Sirene SoHo — Evening Ambiance" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">SoHo</span>
+                        <span class="gallery-item-caption">Evening Ambiance</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8 — Taureau -->
+            <div class="gallery-item scroll-reveal" data-location="taureau">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_81-scaled-1-qwppigk3w3d8i1r2f68xw9bkb9oqd96zaxkx85u1jk.jpg" alt="Taureau — Fondue Setting" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Taureau</span>
+                        <span class="gallery-item-caption">Fondue Setting</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 9 — SoHo — tall -->
+            <div class="gallery-item gallery-item-tall scroll-reveal" data-location="soho">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LASIRENE-56-scaled-1-qwppia4o20xlbk0fbjla7sg4e2564cbm3o7spa20e4.jpg" alt="La Sirene SoHo — Kitchen" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">SoHo</span>
+                        <span class="gallery-item-caption">The Kitchen</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 10 — Taureau -->
+            <div class="gallery-item scroll-reveal" data-location="taureau">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/2024_Snappr-Food-Severine0238-scaled-qwcn00skpdeigsnjgc32imorbe5n9qwo5em09fgpe0.jpg" alt="Taureau — Cheese Platter" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Taureau</span>
+                        <span class="gallery-item-caption">Artisan Cheese Platter</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 11 — UWS -->
+            <div class="gallery-item scroll-reveal" data-location="uws">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_36-scaled-1-qwppimckivebihioc6vfm7d442gxweo4hcp3xvjw58.jpg" alt="La Sirene UWS — Weekend Brunch" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">UWS</span>
+                        <span class="gallery-item-caption">Weekend Brunch</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 12 — Margaux — tall -->
+            <div class="gallery-item gallery-item-tall scroll-reveal" data-location="margaux">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/2024/11/2024_Snappr-Food-Severine0398-768x1151.jpg" alt="Margaux — Dessert Presentation" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Margaux</span>
+                        <span class="gallery-item-caption">Dessert Presentation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 13 — Taureau -->
+            <div class="gallery-item scroll-reveal" data-location="taureau">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_69-scaled-1-qwppiglqv3e3yf85exuylutuvj9ogtlznz5xvfzb8g.jpg" alt="Taureau — Wine Selection" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Taureau</span>
+                        <span class="gallery-item-caption">Wine Selection</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 14 — SoHo -->
+            <div class="gallery-item scroll-reveal" data-location="soho">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/2024_Snappr-Food-Severine0377-scaled-qwcna5hyd39rlhxsapqbe2nlsw828b4ivjqegsfybs.jpg" alt="La Sirene SoHo — Seasonal Dish" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">SoHo</span>
+                        <span class="gallery-item-caption">Seasonal Special</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 15 — UWS — tall -->
+            <div class="gallery-item gallery-item-tall scroll-reveal" data-location="uws">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_81-scaled-1-qwppigk3w3d8i1r2f68xw9bkb9oqd96zaxkx85u1jk.jpg" alt="La Sirene UWS — Table Setting" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">UWS</span>
+                        <span class="gallery-item-caption">Evening Table Setting</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 16 — Margaux -->
+            <div class="gallery-item scroll-reveal" data-location="margaux">
+                <div class="gallery-item-inner">
+                    <img src="https://lasirenenyc.com/wp-content/uploads/elementor/thumbs/LaSirene052023_13-scaled-1-qwppicy6mj1qiokh145e6tnid4zdedmeesx65l7be8.jpg" alt="Margaux — Fine Dining Experience" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-location">Margaux</span>
+                        <span class="gallery-item-caption">Fine Dining Experience</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================================
+         LIGHTBOX
+         ============================================ -->
+    <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <div class="lightbox-overlay" id="lightboxOverlay"></div>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 6 15 12 9 18"/></svg>
+        </button>
+        <div class="lightbox-content">
+            <img class="lightbox-image" id="lightboxImage" src="" alt="">
+            <div class="lightbox-caption" id="lightboxCaption">
+                <span class="lightbox-caption-location" id="lightboxLocation"></span>
+                <span class="lightbox-caption-text" id="lightboxCaptionText"></span>
+            </div>
+        </div>
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+    </div>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,30 Q360,0 720,30 Q1080,60 1440,30 L1440,60 L0,60 Z" fill="var(--navy)"/>
+            </svg>
+        </div>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="logo.webp" alt="La Sirene NYC" class="footer-logo-img">
+                    <p class="footer-tagline">Authentic Homemade French Flavors<br>& Recipes Since 2007</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/lasirenenyc" target="_blank" class="social-link">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        
+                    </a>
+                    <a href="https://tiktok.com/@lasirene_nyc" target="_blank" class="social-link">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.17V11.7a4.83 4.83 0 01-3.77-1.24V6.69h3.77z"/></svg>
+                        
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="soho.html">SoHo</a>
+                    <a href="uws.html">UWS</a>
+                    <a href="taureau.html">Taureau</a>
+                    <a href="margaux.html">Margaux</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+                <p class="footer-copy">&copy; 2007-2025 La Sirene NYC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+</body>
+</html>
